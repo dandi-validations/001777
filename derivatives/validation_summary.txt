@@ -1,0 +1,8 @@
+--- Validation Summary ---
+Total issues: 412
+By severity:
+  INFO: 412
+By validator:
+  dandi: 412
+By standard:
+  DANDI-LAYOUT: 412
